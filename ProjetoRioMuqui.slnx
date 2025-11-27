@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ProjetoRioMuqui/ProjetoRioMuqui.csproj" Id="39ec3048-e2d3-4d35-ab48-e7f32a4f4a31">
+    <Platform Solution="*|x86" Project="x86" />
+  </Project>
+</Solution>
